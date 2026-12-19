@@ -1,3 +1,6 @@
+#Link for the Project Demo Video:
+https://drive.google.com/file/d/1fZKzxjSd3GhkQBZG9tnulo1TjM0HiZyq/view?usp=sharing
+
 # AI Loan Eligibility Checker
 
 A web app that brings loan eligibility, credit score analysis, EMI calculation and AI financial tips into one interface for quick, clear financial decisions.
